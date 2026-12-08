@@ -96,4 +96,4 @@ Just like other challenge.
 1. Update your repository
 2. Pull Request
 3. Waiting for the audit
-4. We will merge your repository after approval
+4. We will merge your repository after approval 
